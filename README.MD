@@ -52,6 +52,21 @@ pod 'GMAOperaSDKAdapter', '2.15.0.0'
 pod install
 ```
 
+#### 安装失败：CDN HTTP/2 错误
+
+若 `pod install` 报如下错误：
+
+```
+[!] CDN: trunk URL couldn't be downloaded: https://cdn.cocoapods.org/Specs/.../xxx.podspec.json
+Response: Error in the HTTP2 framing layer
+```
+
+这是 CocoaPods CDN 的 HTTP/2 传输层问题，与 Podspec 本身无关（直接用 `curl` 访问该 URL 通常可正常返回 200）。禁用 HTTP/2 后重试即可：
+
+```bash
+COCOAPODS_DISABLE_HTTP2=1 pod install
+```
+
 ## 快速开始
 
 ### 1. 初始化 Google Mobile Ads SDK

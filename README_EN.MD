@@ -51,6 +51,21 @@ Then run:
 pod install
 ```
 
+#### Installation Failure: CDN HTTP/2 Error
+
+If `pod install` fails with the following error:
+
+```
+[!] CDN: trunk URL couldn't be downloaded: https://cdn.cocoapods.org/Specs/.../xxx.podspec.json
+Response: Error in the HTTP2 framing layer
+```
+
+This is an HTTP/2 transport-layer issue with the CocoaPods CDN, not a problem with the Podspec itself (fetching the same URL directly via `curl` usually returns 200). Retry with HTTP/2 disabled:
+
+```bash
+COCOAPODS_DISABLE_HTTP2=1 pod install
+```
+
 ## Quick Start
 
 ### 1. Initialize Google Mobile Ads SDK
