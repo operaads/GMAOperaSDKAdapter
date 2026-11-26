@@ -513,14 +513,14 @@
       "kind": "StringLiteral",
       "offset": 165,
       "length": 10,
-      "value": "\"2.15.0.0\""
+      "value": "\"2.16.0.0\""
     },
     {
       "filePath": "\/Users\/luanchen\/Documents\/gitlab\/OpAdxSdk_osa\/Adapter\/OpAdxAdapterAdmob\/OpAdxAdapterAdmob\/SdkVersion.swift",
       "kind": "StringLiteral",
       "offset": 209,
       "length": 6,
-      "value": "\"1002\""
+      "value": "\"1003\""
     }
   ]
 }
