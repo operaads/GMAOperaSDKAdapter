@@ -1,5 +1,4 @@
 # GMAOperaSDKAdapter
-# GMAOperaSDKAdapter
 
 Opera Ads SDK 的 Google Mobile Ads (AdMob) 聚合平台自定义适配器。
 
@@ -422,7 +421,7 @@ A: 确保正确设置了 `GADNativeAdView` 的所有可点击视图。
 ## 技术支持
 
 - 📧 Email: chenl@opera.com
-- 📖 文档: [Opera Ads iOS SDK 文档]
+- 📖 文档: [Opera Ads iOS SDK 文档](https://doc.oa.opera.com/publisher/app/sdk/ios/)
 - 🐛 问题反馈: [GitHub Issues](https://github.com/operaads/GMAOperaSDKAdapter/issues)
 
 ## 许可证
